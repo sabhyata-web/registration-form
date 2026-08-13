@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+      body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: lightgray;
+    text-align: center;
+}
+h2 {
+    text-align: center;
+}
+.form-box {
+    background-color: white;
+    width: 350px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+input, textarea {
+    padding: 8px;
+    margin-top: 5px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+input[type="submit"] {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input[type="reset"] {
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#output {
+    display: none;
+}
+
+    </style>
+    <link rel="icon" href="form logo.png" type="image/x-icon" >
+</head>
+
+<body>
+
+    <h2>Registration Form</h2>
+
+    <div id="formSection">
+
+    <form id="registrationForm" class="form-box">
+
+        <label>Full Name:</label>
+        <input type="text" id="name"  name="name" placeholder="Enter your name">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password">
+        <br><br>
+
+        <label>Confirm Password:</label>
+        <input type="password" name="confirmPassword" placeholder="Confirm password">
+        <br><br>
+
+        <label>Gender:</label>
+
+        <input type="radio" name="gender" value="Male">
+        <label>Male</label>
+
+        <input type="radio" name="gender" value="Female">
+        <label>Female</label>
+
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date"  id= "dob" name="dob">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel"  id ="phone" name="phone" placeholder="Enter phone number">
+        <br><br>
+
+        <label>Address:</label>
+        <textarea  id= "address" name="address" placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <input type="checkbox" name="terms">
+        <label>I agree to the terms and conditions</label>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+  
+<script>
+
+  document.getElementById("registrationForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        alert("Form submitted!");
+
+    });
+
+
+
+</script>
+</body>
+</html>
